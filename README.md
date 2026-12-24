@@ -1,6 +1,6 @@
 # AIが失敗するたびに注意書きを足していたら、きりがない
 
-長い指示を一枚で渡していた頃、AIは途中で自分のしていたことを見失いました。今は、その段階で要ることだけを短く渡しています。
+「必ず本人確認をすること」と何度書いても、AIは昨日守った手順を今日は飛ばします。だから私は、次へ進んでいい条件のほうを、プログラムに書いておきます。
 
 この記事に合わせて用意したものです。記事:https://ai-sns-site.pages.dev/a/keep-ai-on-track-with-scripts
 
@@ -15,7 +15,7 @@ Claude Code か Codex に、こう頼んでください。
 | どこ | 何 |
 |---|---|
 | [`leash/`](leash/) | AIに仕事を一束ずつ渡すCLI |
-| [`data/which-tool.csv`](data/which-tool.csv) | 私の選び方。 |
+| [`data/which-tool.csv`](data/which-tool.csv) | 迷ったら、例外の多さで決める。 |
 | [`data/words-count.csv`](data/words-count.csv) | 同じ18件。同じAIには8件、8件、2件と渡した。 |
 | [`sources.md`](sources.md) | 記事に出てきた事実の出典 |
 
