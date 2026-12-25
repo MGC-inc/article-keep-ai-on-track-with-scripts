@@ -16,7 +16,6 @@ Claude Code か Codex に、こう頼んでください。
 |---|---|
 | [`leash/`](leash/) | AIに仕事を少しずつ渡すCLI |
 | [`data/which-tool.csv`](data/which-tool.csv) | Langflowは画面で部品をつないで作り、LangGraphは段階と行き先を自分で書いて作る。 |
-| [`data/words-count.csv`](data/words-count.csv) | 同じ18件。同じAIには8件、8件、2件と渡した。 |
 | [`sources.md`](sources.md) | 記事に出てきた事実の出典 |
 
 ふだん使っているCLIの一式は [one-chat-kit](https://github.com/MGC-inc/one-chat-kit) にあります。MITライセンス。使ってみて分かったことがあれば、Issues に書いてもらえるとうれしいです。
